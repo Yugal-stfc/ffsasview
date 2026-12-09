@@ -501,7 +501,7 @@ jobs:
           name: SasView-Installer-${{ matrix.os }}-${{ matrix.python-version }}
           path: |
             installers/dist/setupSasView.exe
-            installers/dist/SasView6-macos-latest.dmg
+            installers/dist/SasView6-macos-15.dmg
             installers/dist/SasView6-macos-15-intel.dmg
             installers/dist/SasView6.tar.gz
           if-no-files-found: ignore

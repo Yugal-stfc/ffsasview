@@ -35,7 +35,7 @@ installer_jobs = []
 os_release_list = [
     "ubuntu-22.04",
     "windows-latest",
-    "macos-latest",
+    "macos-15",
 ]
 
 # List of OS images to use for release tests
